@@ -1,0 +1,14 @@
+{
+  "name": "from-s-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FROM.S creative x AI portfolio (single self-unpacking index.html bundle)",
+  "scripts": {
+    "serve": "python3 -m http.server 4173",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  }
+}
